@@ -13,7 +13,7 @@ class InstanceDelegate extends Delegate {
     $this->namespace= (
       $namespace ??
       (($impl= $this->type->annotation(Implementation::class)) ? $impl->argument(0) : null) ??
-      strtolower($this->type->declaredName())
+      strtolower($this->type->declaredName() ?? '')
     );
   }
 
