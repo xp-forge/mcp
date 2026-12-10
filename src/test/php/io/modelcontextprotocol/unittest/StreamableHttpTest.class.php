@@ -114,6 +114,20 @@ class StreamableHttpTest {
     Assert::equals([['message' => 'one'], ['message' => 'two']], $results);
   }
 
+  #[Test, Values(['/', '/?tenant=example', '/public/?tools=diagrams,rendering'])]
+  public function pass($path) {
+    $routes= [
+      '/' => function($call) use(&$target) {
+        $target= $call->request()->path();
+        return $call->respond(200, 'OK', ['Content-Type' => 'application/json'], $this->result(true));
+      }
+    ];
+    $fixture= new StreamableHttp(new TestEndpoint($routes, $path));
+    $fixture->call('test')->next();
+
+    Assert::equals($path, $target);
+  }
+
   #[Test, Expect(class: FormatException::class, message: 'Unexpected content type "text/plain"')]
   public function unexpected_content_type() {
     $fixture= new StreamableHttp(new TestEndpoint([

@@ -3,6 +3,10 @@ Model Context Protocol change log
 
 ## ?.?.? / ????-??-??
 
+## 0.15.0 / 2026-12-10
+
+* Pass query string to MCP server endpoint - @thekid
+
 ## 0.14.0 / 2026-10-17
 
 * Added compatibility with `xp-forge/json` version 7.0+ - @thekid
