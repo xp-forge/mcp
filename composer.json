@@ -12,7 +12,7 @@
     "xp-forge/json": "^7.0 | ^6.0",
     "xp-forge/web-auth": "^7.0 | ^6.0",
     "xp-forge/sessions": "^4.0",
-    "php" : ">=7.4.0"
+    "php" : ">=8.0.0"
   },
   "require-dev" : {
     "xp-framework/test": "^2.0"

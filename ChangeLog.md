@@ -3,6 +3,11 @@ Model Context Protocol change log
 
 ## ?.?.? / ????-??-??
 
+## 1.0.0 / 2026-12-12
+
+**Heads up:** Dropped support for PHP 7.4, see xp-framework/rfc#343
+  (@thekid)
+
 ## 0.15.0 / 2026-12-10
 
 * Pass query string to MCP server endpoint - @thekid
